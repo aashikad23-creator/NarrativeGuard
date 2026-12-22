@@ -1,0 +1,21 @@
+characters:
+  Mara:
+    location: Lighthouse
+    voice: Precise, formal, a retired signals officer.
+    knows: []
+    never_says: [gonna, whatever]
+  Jon:
+    location: Lighthouse
+    voice: Warm, evasive fisherman.
+    knows: [sent_signal]
+  Elias:
+    alive: false
+facts:
+  sent_signal:
+    text: Jon sent the distress signal from the harbor
+    keywords: [sent from the harbor, sent the signal]
+relationships:
+  - [Mara, sibling_of, Jon]
+rules:
+  - forbid: '\b(cellphone|smartphone)\b'
+    message: The series is set in 1962
